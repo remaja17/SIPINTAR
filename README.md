@@ -24,9 +24,9 @@ Alternatif cepat: jalankan server statis lokal. Service worker membutuhkan HTTPS
 ## Deploy gratis ke Cloudflare Pages
 1. Buat akun Cloudflare.
 2. Buat repository GitHub baru, unggah isi folder proyek.
-3. Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git.
+3. Cloudflare Dashboard → Workers & Pages → Create application → Pages → Connect to Git. Pastikan membuat proyek Pages, bukan Worker.
 4. Pilih repository.
-5. Framework preset: None; Build command kosong; Build output directory: `public`.
+5. Framework preset: None; Build command kosong; Build output directory: `public`; Root directory: `/`. Jangan isi Deploy command; Pages tidak memakai `npx wrangler deploy` pada pengaturan build.
 6. Deploy. Cloudflare memberi alamat `https://nama-proyek.pages.dev`.
 7. Setiap push ke branch produksi akan memicu deploy ulang.
 
@@ -51,3 +51,4 @@ Endpoint pemeriksaan: `/api/health`.
 - `schema.sql` — rancangan skema Cloudflare D1 untuk backend berikutnya
 - `android-wrapper/` — catatan integrasi APK
 - `docs/` — rancangan teknis
+\n\n## Penting: Pages, bukan Workers Build\nRepository ini adalah Cloudflare Pages. Buat proyek melalui Create application → Pages → Connect to Git. Jika layar pengaturan menampilkan Deploy command `npx wrangler deploy`, itu adalah alur Workers dan bukan pengaturan Pages yang dimaksud.\n
