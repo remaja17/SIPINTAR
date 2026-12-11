@@ -1,0 +1,7 @@
+{
+  "name": "si-pintar-cbt",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev": "wrangler pages dev public", "deploy": "wrangler pages deploy public", "typecheck": "echo 'Vanilla JS starter'" },
+  "devDependencies": {"wrangler": "^4.0.0"}
+}
